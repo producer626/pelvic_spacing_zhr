@@ -1,0 +1,26 @@
+# Data and Datasets
+data/
+dataset/
+data_spacing/
+
+# Model Weights and Training Logs
+outputs/
+checkpoints/
+*.pth
+*.pkl
+
+# Inference Results and Temp Files
+result/
+test_images_outputs/
+test_info/
+train_info/
+
+# System and IDE specific files
+.idea/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# Misc
+redundant_files/

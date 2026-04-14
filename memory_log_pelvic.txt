@@ -1,0 +1,6 @@
+Timestamp,Batch,Step,RSS_MB,VMS_MB,Process_%,System_Available_MB,System_%
+18:05:37,0,Initialization,695.4,5194.8,0.5,108336.9,15.7
+18:05:38,0,Before_Model_Load,695.7,5194.8,0.5,108403.4,15.7
+18:05:42,0,After_Model_Load,956.5,15326.0,0.7,107886.9,16.1
+18:05:57,1,Single_Case_Data_Loaded,1592.8,16122.0,1.2,107031.4,16.8
+18:06:06,1,Single_Case_Inference_Complete,1934.4,23133.9,1.5,106725.9,17.0
